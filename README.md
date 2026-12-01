@@ -90,6 +90,10 @@ BuildVersion:		25G83
 - Disable mouse acceleration.
 - Set the mouse movement scale factor to 1x.
 
+### Terminal (`com.apple.Terminal`)
+
+- Focus follows the mouse cursor to any Terminal windows.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
