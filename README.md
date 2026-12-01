@@ -85,6 +85,11 @@ BuildVersion:		25G83
 - The time separator stays solid continuously.
 - Set the digital clock format to `EEE d MMM HH:mm:ss`.
 
+### Mouse (`com.apple.mouse`)
+
+- Disable mouse acceleration.
+- Set the mouse movement scale factor to 1x.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
