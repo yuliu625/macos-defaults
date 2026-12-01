@@ -80,6 +80,11 @@ BuildVersion:		25G83
 - Show removable media on desktop.
 - Show connected servers on desktop.
 
+### Clock (`com.apple.menuextra.clock`)
+
+- The time separator stays solid continuously.
+- Set the digital clock format to `EEE d MMM HH:mm:ss`.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
