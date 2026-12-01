@@ -29,4 +29,40 @@ defaults write com.apple.finder "_FXSortFoldersFirst" -bool "true"
 # Open folders in a new window.
 defaults write com.apple.finder "FinderSpawnTab" -bool "false"
 
+# Default search scope
+# Search the current folder.
+defaults write com.apple.finder "FXDefaultSearchScope" -string "SCcf"
+
+# Empty bin items after 30 days
+# Keep bin as is.
+defaults write com.apple.finder "FXRemoveOldTrashItems" -bool "false"
+
+# Changing file extension warning
+# Display a warning when changing a file extension in the Finder.
+defaults write com.apple.finder "FXEnableExtensionChangeWarning" -bool "true"
+
+# Save to disk location
+# Home directory is opened in the fileviewer dialog when saving a new document.
+defaults write NSGlobalDomain "NSDocumentSaveNewDocumentsToCloud" -bool "false"
+
+# Title bar icons
+# Hide icon from the title bar.
+# defaults write com.apple.universalaccess "showWindowTitlebarIcons" -bool "false"
+
+# Toolbar title rollover delay
+# Remove the delay when hovering the toolbar title.
+defaults write NSGlobalDomain "NSToolbarTitleViewRolloverDelay" -float "0"
+
+# Sidebar icon size
+# Set the Finder sidebar icon size to Large.
+defaults write NSGlobalDomain "NSTableViewDefaultSizeMode" -int "3"
+
+# Column auto sizing
+# Columns automatically resize to fit content.
+defaults write com.apple.finder "_FXEnableColumnAutoSizing" -bool "true"
+
+# Status bar
+# Show path bar.
+defaults write com.apple.finder "ShowStatusBar" -bool "true"
+
 # killall Finder
