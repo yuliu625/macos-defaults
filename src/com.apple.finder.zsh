@@ -66,3 +66,34 @@ defaults write com.apple.finder "_FXEnableColumnAutoSizing" -bool "true"
 defaults write com.apple.finder "ShowStatusBar" -bool "true"
 
 # killall Finder
+
+
+
+#!/usr/bin/env zsh
+# set -e
+
+# Keep folders on top
+# Keep folders on top when sorting.
+defaults write com.apple.finder "_FXSortFoldersFirstOnDesktop" -bool "true"
+
+# All icons
+# Show all icons on desktop.
+defaults write com.apple.finder "CreateDesktop" -bool "true"
+
+# Disks
+# Show hard disks on desktop.
+defaults write com.apple.finder "ShowHardDrivesOnDesktop" -bool "true"
+
+# External disks
+# Show external disks on desktop.
+defaults write com.apple.finder "ShowExternalHardDrivesOnDesktop" -bool "true"
+
+# Removable media
+# Show removable media on desktop.
+defaults write com.apple.finder "ShowRemovableMediaOnDesktop" -bool "true"
+
+# Connected servers
+# Show connected servers on desktop.
+defaults write com.apple.finder "ShowMountedServersOnDesktop" -bool "true"
+
+# killall Finder
