@@ -55,12 +55,21 @@ BuildVersion:		25G83
 ### Finder (`com.apple.finder`)
 
 - Hide the Finder "Quit" option.
-- Show all file extensions inside the Finder.
-- Show hidden files inside the Finder.
-- Show path bar in the bottom of the Finder windows.
+- **Show all file extensions inside the Finder.**
+- **Show hidden files inside the Finder.**
+- **Show path bar in the bottom of the Finder windows.**
 - List view.
-- Keep folders on top when sorting by name.
+- **Keep folders on top when sorting by name.**
 - Open folders in a new window.
+- Search the current folder.
+- Keep bin as is.
+- Display a warning when changing a file extension in the Finder.
+- Home directory is opened in the fileviewer dialog when saving a new document.
+- Hide icon from the title bar.
+- Remove the delay when hovering the toolbar title.
+- Set the Finder sidebar icon size to `Large`.
+- Columns automatically resize to fit content.
+- Show path bar.
 
 ## References
 
