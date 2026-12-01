@@ -71,6 +71,15 @@ BuildVersion:		25G83
 - Columns automatically resize to fit content.
 - Show path bar.
 
+### Desktop (`com.apple.finder`)
+
+- Keep folders on top when sorting.
+- Show all icons on desktop.
+- Show hard disks on desktop.
+- Show external disks on desktop.
+- Show removable media on desktop.
+- Show connected servers on desktop.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
