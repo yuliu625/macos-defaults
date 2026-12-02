@@ -94,6 +94,11 @@ BuildVersion:		25G83
 
 - Focus follows the mouse cursor to any Terminal windows.
 
+### Trackpad (`com.apple.AppleMultitouchTrackpad`)
+
+- Set click weight to `Light`.
+- Dragging without drag lock.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
