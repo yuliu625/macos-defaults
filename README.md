@@ -99,6 +99,15 @@ BuildVersion:		25G83
 - Set click weight to `Light`.
 - Dragging without drag lock.
 
+### Keyboard (`com.apple.keyboard`)
+
+- When a key is held down, the accents menu is displayed.
+- The `Fn` or `🌐` key switches between keyboard layouts for writing in other languages (known as input sources).
+- Pressing a function key will perform the special feature printed on that key.
+- Enable moving focus with `Tab` and `Shift + Tab`.
+- **Pressing Space twice inserts two spaces (instead of a period and a space).**
+- Turn on the language indicator while switching input sources.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
