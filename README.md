@@ -108,6 +108,13 @@ BuildVersion:		25G83
 - **Pressing Space twice inserts two spaces (instead of a period and a space).**
 - Turn on the language indicator while switching input sources.
 
+### Mission Control (`com.apple.spaces`)
+
+- Keep the Spaces arrangement.
+- Group windows by application.
+- Do not switch to a Space with open windows for the application.
+- Displays have separate Spaces.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
