@@ -136,6 +136,11 @@ BuildVersion:		25G83
 
 - Stop Time Machine from asking to use newly connected disks for backup.
 
+### Activity Monitor (`com.apple.ActivityMonitor`)
+
+- Refresh stats every 5 seconds.
+- Show the standard app icon in the Dock.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
