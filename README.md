@@ -153,6 +153,10 @@ BuildVersion:		25G83
 
 - The Help window stays on top of other windows.
 
+### Music (`com.apple.Music`)
+
+- Notifications will not be displayed.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
