@@ -132,6 +132,10 @@ BuildVersion:		25G83
 - Rich text is enabled.
 - Quotes will remain in the form they are typed.
 
+### Time Machine (`com.apple.TimeMachine`)
+
+- Stop Time Machine from asking to use newly connected disks for backup.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
