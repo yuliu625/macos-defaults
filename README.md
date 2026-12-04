@@ -145,6 +145,10 @@ BuildVersion:		25G83
 
 - ~~Show the subject field in Messages.~~
 
+### Apple Intelligence (`com.apple.CloudSubscriptionFeatures`)
+
+- ~~Deactivate Apple Intelligence.~~
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
