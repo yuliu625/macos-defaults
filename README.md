@@ -123,6 +123,10 @@ BuildVersion:		25G83
 
 - Show the build duration in the Xcode's toolbar.
 
+### Simulator (`com.apple.iphonesimulator`)
+
+- Set the Simulator screenshot location to `~/Pictures/SimulatorScreenshots`.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
