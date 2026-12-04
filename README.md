@@ -141,6 +141,10 @@ BuildVersion:		25G83
 - Refresh stats every 5 seconds.
 - Show the standard app icon in the Dock.
 
+### Messages (`com.apple.MobileSMS`)
+
+- ~~Show the subject field in Messages.~~
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
