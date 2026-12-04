@@ -149,6 +149,10 @@ BuildVersion:		25G83
 
 - ~~Deactivate Apple Intelligence.~~
 
+### Help Menu (`com.apple.helpviewer`)
+
+- The Help window stays on top of other windows.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
