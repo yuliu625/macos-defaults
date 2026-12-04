@@ -115,6 +115,10 @@ BuildVersion:		25G83
 - Do not switch to a Space with open windows for the application.
 - Displays have separate Spaces.
 
+### Feedback Assistant (`com.apple.appleseed.FeedbackAssistant`)
+
+- Do not autogather large files when submitting a report.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
