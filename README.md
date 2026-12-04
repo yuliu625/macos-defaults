@@ -2,6 +2,12 @@
 
 Idempotent macOS system defaults configuration, organized by domains.
 
+## Usage
+
+```zsh
+for f in src/*.zsh(N); do zsh "$f"; done
+```
+
 ## System
 
 ### Architecture
