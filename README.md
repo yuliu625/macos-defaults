@@ -119,6 +119,10 @@ BuildVersion:		25G83
 
 - Do not autogather large files when submitting a report.
 
+### Xcode (`com.apple.dt.Xcode`)
+
+- Show the build duration in the Xcode's toolbar.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
