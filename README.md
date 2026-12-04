@@ -157,6 +157,10 @@ BuildVersion:		25G83
 
 - Notifications will not be displayed.
 
+### Launch Services (`com.apple.LaunchServices`)
+
+- "Application Downloaded from Internet" popup will display.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
