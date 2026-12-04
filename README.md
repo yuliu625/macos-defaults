@@ -127,6 +127,11 @@ BuildVersion:		25G83
 
 - Set the Simulator screenshot location to `~/Pictures/SimulatorScreenshots`.
 
+### TextEdit (`com.apple.TextEdit`)
+
+- Rich text is enabled.
+- Quotes will remain in the form they are typed.
+
 ## References
 
 - [Apple Developer Documentation - NSUserDefaults](https://developer.apple.com/documentation/foundation/nsuserdefaults)
