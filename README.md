@@ -30,7 +30,7 @@ BuildVersion:		25G83
 ## Usage
 
 ```zsh
-zsh scripts/apply-all.zsh
+zsh ./scripts/apply-all.zsh
 ```
 
 ## Domains
